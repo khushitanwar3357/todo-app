@@ -1,0 +1,256 @@
+
+/* --- 1. Main Page Layout Wrapper --- */
+.table-wrapper {
+    max-width: 1050px;
+    margin: 50px auto;
+    padding: 0 24px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* --- 2. Title Section Styling --- */
+.table-header-title h2 {
+    color: #1e1b4b; 
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+/* --- 3. Premium Table Container --- */
+.responsive-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 20px -2px rgba(30, 27, 75, 0.04), 
+                0 10px 30px -3px rgba(30, 27, 75, 0.06);
+    border: 1px solid #e2e8f0;
+}
+
+/* --- 4. Table Core Elements --- */
+.modern-todo-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    text-align: left;
+}
+
+/* --- 5. Dark Blue Header Row --- */
+.modern-todo-table th {
+    background-color: #4d73cd; 
+    color: #f8fafc; 
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.85px;
+    padding: 18px 24px;
+}
+
+.modern-todo-table th:first-child {
+    border-top-left-radius: 13px;
+}
+.modern-todo-table th:last-child {
+    border-top-right-radius: 13px;
+}
+
+/* --- 6. Table Body Cells & Data Rows --- */
+.modern-todo-table td {
+    padding: 18px 24px;
+    color: #334155;
+    font-size: 14px;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.modern-todo-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* --- 7. Zebra Striping & Hover Animations --- */
+.modern-todo-table tbody tr:nth-child(even) {
+    background-color: #f8fafc; 
+}
+
+.modern-todo-table tbody tr {
+    transition: all 0.15s ease-in-out;
+}
+
+.modern-todo-table tbody tr:hover {
+    background-color: #eef2ff; 
+}
+
+/* --- 8. Column Formatting --- */
+.serial-num {
+    font-weight: 600;
+    color: #6366f1; 
+    font-family: monospace;
+    font-size: 13px;
+}
+
+.task-title-cell {
+    font-weight: 600;
+    color: #1e293b;
+    font-size: 15px;
+}
+
+.task-desc-cell {
+    color: #475569;
+    line-height: 1.6;
+}
+
+/* --- 9. Fallback Screen Messages --- */
+.empty-msg, .status-msg {
+    text-align: center;
+    color: #64748b;
+    font-size: 15px;
+    margin-top: 35px;
+    font-style: italic;
+}
+/* --- 9. Modern Delete Button Styling --- */
+.delete-btn {
+    background-color: #fef2f2; /* Light Red background */
+    color: #ef4444; /* Bright Red text */
+    border: 1px solid #fee2e2;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Hover Effect for Delete Button */
+.delete-btn:hover {
+    background-color: #ef4444; /* Turns solid red on hover */
+    color: #ffffff; /* Text turns white */
+    border-color: #ef4444;
+    box-shadow: 0 4px 6px -1px rgba(239, 68, 68, 0.2);
+}
+.table-wrapper {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.table-header-title h2 {
+    color: #333;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+.responsive-table-container {
+    overflow-x: auto;
+}
+
+.modern-todo-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.modern-todo-table th, 
+.modern-todo-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #eef2f5;
+}
+
+.modern-todo-table th {
+    background-color: #f7f9fa;
+    color: #555;
+    font-weight: 600;
+}
+
+.serial-num {
+    color: #888;
+}
+
+.task-title-cell {
+    font-weight: 500;
+    color: #2c3e50;
+}
+
+.task-desc-cell {
+    color: #7f8c8d;
+}
+
+/* इनपुट बॉक्स स्टाइल जब एडिट मोड ऑन हो */
+.edit-input {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.edit-input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.2);
+}
+
+/* बटन ग्रुप कंटेनर */
+.btn-group {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+}
+
+/* बटन्स की सामान्य स्टाइल */
+.btn-group button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 13px;
+    transition: background 0.2s;
+}
+
+.edit-btn {
+    background-color: #3b82f6;
+    color: white;
+}
+
+.edit-btn:hover {
+    background-color: #2563eb;
+}
+
+.delete-btn {
+    background-color: #ef4444;
+    color: white;
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+}
+
+.save-btn {
+    background-color: #10b981;
+    color: white;
+}
+
+.save-btn:hover {
+    background-color: #059669;
+}
+
+.cancel-btn {
+    background-color: #6b7280;
+    color: white;
+}
+
+.cancel-btn:hover {
+    background-color: #4b5563;
+}
+
+.empty-msg, .status-msg {
+    text-align: center;
+    color: #666;
+    padding: 20px;
+}

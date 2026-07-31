@@ -1,0 +1,109 @@
+
+/* Clean Light Theme Container with Subtle AI Aura */
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff; 
+  border-radius: 16px;
+  /* Very soft modern shadow combined with a subtle purple tint */
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.05), 
+              0 1px 3px rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(99, 102, 241, 0.12); /* Soft purple border */
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+/* Premium Gradient Heading (AI Style) */
+.container h1 {
+  font-size: 26px;
+  font-weight: 700;
+  /* Premium indigo to purple gradient text */
+  background: linear-gradient(135deg, #4f46e5, #7c3aed); 
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 28px;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+/* Vertical layout structure */
+.container form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Sleek Tech-styled Labels */
+.container label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280; /* Modern slate gray */
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: -12px;
+}
+
+/* Modern Inputs with clean styling */
+.container input[type="text"],
+.container textarea {
+  width: 100%;
+  padding: 14px;
+  background-color: #f9fafb; /* Light off-white background */
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 15px;
+  color: #1f2937;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+}
+
+/* Placeholder styling */
+.container input::placeholder,
+.container textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* Smart Focus Glow - Triggered when user clicks inside fields */
+.container input:focus,
+.container textarea:focus {
+  outline: none;
+  background-color: #ffffff;
+  border-color: #6366f1; /* Intelligent Indigo focus */
+  box-shadow: 0 0 0 1px #6366f1, 
+              0 0 12px rgba(99, 102, 241, 0.15); /* Soft light glow */
+}
+
+/* Textarea limits */
+.container textarea {
+  height: 110px;
+  resize: vertical;
+}
+
+/* Dynamic AI Action Button */
+.container .submit {
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: #ffffff;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.25);
+  transition: all 0.2s ease;
+  margin-top: 10px;
+}
+
+/* Interactive Hover state for button */
+.container .submit:hover {
+  background: linear-gradient(135deg, #4338ca, #4f46e5);
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.35); /* Glow expands slightly */
+  transform: translateY(-1px);
+}
+
+/* Click feedback animation */
+.container .submit:active {
+  transform: translateY(1px);
+  box-shadow: 0 2px 8px rgba(99, 102, 241, 0.2);
+}
